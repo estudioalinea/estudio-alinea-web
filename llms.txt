@@ -21,14 +21,14 @@ Datos clave:
 - Dossier de capacidades: $ 400.000 más IVA. Presentación de la empresa para licitaciones, altas como proveedor y reuniones.
 - Manual de la empresa: $ 800.000 más IVA. Presentación, política de calidad, seguridad y ambiente, organigrama, procesos, equipos y capacitaciones, ordenado con criterio ISO.
 - Identidad de marca: $ 600.000 más IVA. Logo, colores y tipografías para usar igual en todos lados.
-- Mantenimiento de web y ficha: $ 200.000 más IVA por mes. Un cambio por mes, control de que la web funcione y esté protegida, y seguimiento de cómo te encuentran en Google.
-- Kit Proveedor con web simple: $ 2.240.000 más IVA
-- Kit Proveedor con sitio completo: $ 2.880.000 más IVA
+- Mantenimiento de web y ficha: $ 50.000 más IVA por mes. Un cambio por mes, control de que la web funcione y esté protegida, y seguimiento de cómo te encuentran en Google. El alojamiento de la web no se cobra.
+- Kit Proveedor: $ 1.400.000 más IVA (web, ficha de Google, manual de la empresa, kit para ferias, lista de documentación; alojamiento sin costo)
+- Kit Proveedor completo: $ 2.200.000 más IVA (suma sitio completo y dossier de capacidades)
 
 Descuento en la puesta a punto por contratar varios servicios juntos (no aplica al mantenimiento): 5 % (dos), 10 % (tres), 15 % (cuatro), 20 % (cinco).
 
 ## Kit Proveedor (minería y petróleo y gas)
-Para empresas y pymes que quieren venderle a mineras, operadoras o sus contratistas. Incluye web con sección para compras y proveedores, ficha de Google, dossier de capacidades, manual de la empresa ordenado con criterio ISO, kit para ferias y reuniones (presentación, hoja de una página, tarjeta con QR) y lista de documentación para el alta. Plazo de 3 a 4 semanas. No es certificación ISO ni incluye los trámites de alta como proveedor.
+Para empresas y pymes que quieren venderle a mineras, operadoras o sus contratistas. Incluye web con sección para compras y pedido de cotización, ficha de Google, manual de la empresa ordenado con criterio ISO, kit para ferias y reuniones (presentación, hoja de una página, tarjeta con QR), lista de documentación para el alta y alojamiento de la web sin costo. La versión completa suma sitio completo y dossier de capacidades. Versiones para minería y para petróleo y gas. Plazo de 3 a 4 semanas. No es certificación ISO ni incluye los trámites de alta como proveedor.
 
 ## Automatización con IA
 Sistema a nombre de la empresa que avisa, ordena y deja todo listo para revisar, con las herramientas que la empresa ya usa. Precio después de un diagnóstico sin costo de 45 minutos.

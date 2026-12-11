@@ -119,7 +119,16 @@ main{flex:1;padding-block:28px 56px}
 .ventajas h4,.sub-depto{margin:0;font-size:.74rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--bronce-texto)}
 .otro button{background:none;border:0;padding:0;text-decoration:underline;cursor:pointer;color:var(--tinta)}
 .pie{background:var(--pizarra);color:var(--pergamino);font-size:.78rem;padding-block:18px;text-align:center}
+.dudas{background:#EDF1F6;padding-block:40px 48px}.dudas h2{font-family:var(--f-display);font-weight:500;font-size:clamp(1.65rem,6.4vw,2.1rem);line-height:1.15;margin-bottom:18px}
+.dudas details{background:#fff;margin-bottom:8px}.dudas summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:56px;padding:14px 18px;font-weight:600;font-size:.97rem;line-height:1.4}.dudas summary::-webkit-details-marker{display:none}
+.dudas summary::after{content:"";flex:none;width:8px;height:8px;border:solid var(--bronce-texto);border-width:0 2px 2px 0;transform:rotate(45deg)}.dudas details[open] summary::after{transform:rotate(225deg)}.dudas details p{padding:0 18px 18px;font-size:.95rem;color:var(--tinta-suave)}
+/* Sin beige y con una sola letra por nivel (11/12) */
+:root{--linea:#D5DCE5;--pista:#DCE3EB}body,.ventajas{background:#fff}.ventajas{background:#EDF1F6;border-left:0}
+.opcion,.btn-linea,.campo input,.elegir button{background:#fff;border-color:#AEB9C7}.tarjeta{background:#fff}.elegir button[aria-pressed="true"]{background:#EDF1F6}
+.intro h1 em{font-style:normal;color:inherit}.titulo-bloque{font-family:var(--f-sans);font-weight:600;font-size:1.15rem;line-height:1.35}.form-inicio{border-top:0;padding-top:4px}
+main{padding-bottom:44px}
 </style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿De qué depende el precio?", "acceptedAnswer": {"@type": "Answer", "text": "De lo que le falta a tu empresa. Si ya tenés una web que funciona o la ficha de Google al día, eso no se suma. Por eso primero te hacemos 6 preguntas."}}, {"@type": "Question", "name": "¿Qué servicios se pueden contratar?", "acceptedAnswer": {"@type": "Answer", "text": "Web, ficha de Google, dossier de capacidades, marca, redes y mantenimiento. Para quienes le venden a minería o a oil and gas, también está el Kit Proveedor, que junta todo lo que pide un área de compras."}}, {"@type": "Question", "name": "¿El precio puede cambiar después?", "acceptedAnswer": {"@type": "Answer", "text": "No. Antes de arrancar recibís una propuesta con el precio cerrado, los plazos y qué incluye."}}, {"@type": "Question", "name": "¿Hay que pagar algo todos los meses?", "acceptedAnswer": {"@type": "Answer", "text": "El mantenimiento es opcional. El alojamiento de la web no se cobra; lo único aparte es el dominio, que se renueva una vez por año."}}, {"@type": "Question", "name": "¿Cómo se paga?", "acceptedAnswer": {"@type": "Answer", "text": "La mitad al arrancar y la otra mitad al terminar, siempre con factura. El mantenimiento se paga mes a mes."}}, {"@type": "Question", "name": "¿A nombre de quién queda todo?", "acceptedAnswer": {"@type": "Answer", "text": "A nombre de tu empresa: dominio, web, ficha y archivos. Al terminar te entregamos los accesos."}}, {"@type": "Question", "name": "¿Los precios incluyen IVA?", "acceptedAnswer": {"@type": "Answer", "text": "Son en pesos, más IVA, y siempre con factura."}}]}</script>
 </head>
 <body>
 <header class="barra">
@@ -129,6 +138,7 @@ main{flex:1;padding-block:28px 56px}
   </div>
 </header>
 <main><div class="envoltura" id="app" aria-live="polite"></div></main>
+<section class="dudas" id="dudas"><div class="envoltura"><h2>Preguntas sobre el precio</h2><details open><summary>¿De qué depende el precio?</summary><p>De lo que le falta a tu empresa. Si ya tenés una web que funciona o la ficha de Google al día, eso no se suma. Por eso primero te hacemos 6 preguntas.</p></details><details><summary>¿Qué servicios se pueden contratar?</summary><p>Web, ficha de Google, dossier de capacidades, marca, redes y mantenimiento. Para quienes le venden a minería o a oil and gas, también está el Kit Proveedor, que junta todo lo que pide un área de compras.</p></details><details><summary>¿El precio puede cambiar después?</summary><p>No. Antes de arrancar recibís una propuesta con el precio cerrado, los plazos y qué incluye.</p></details><details><summary>¿Hay que pagar algo todos los meses?</summary><p>El mantenimiento es opcional. El alojamiento de la web no se cobra; lo único aparte es el dominio, que se renueva una vez por año.</p></details><details><summary>¿Cómo se paga?</summary><p>La mitad al arrancar y la otra mitad al terminar, siempre con factura. El mantenimiento se paga mes a mes.</p></details><details><summary>¿A nombre de quién queda todo?</summary><p>A nombre de tu empresa: dominio, web, ficha y archivos. Al terminar te entregamos los accesos.</p></details><details><summary>¿Los precios incluyen IVA?</summary><p>Son en pesos, más IVA, y siempre con factura.</p></details></div></section>
 <footer class="pie"><div class="envoltura">Estudio Alinea · Mendoza · Empresas técnicas e industriales de todo el país</div></footer>
 
 <script>
@@ -378,7 +388,7 @@ main{flex:1;padding-block:28px 56px}
     evento("cotizador_resultado", { paquete: grande ? "proveedor" : "zona", total: total });
     el('<section class="pantalla">' + hola + depto + (items.length ? puesta + redes : redes + puesta) + auto +
       '<div class="tarjeta"><p class="condiciones">' +
-      (items.length ? '<span>La puesta a punto se paga en 3 partes: 50 % al arrancar, 30 % con la primera versión y 20 % al entregar todo.</span>' : '') +
+      (items.length ? '<span>La puesta a punto se paga en 2 partes: 50 % al arrancar y 50 % al terminar.</span>' : '') +
       '<span>Precios en pesos, más IVA. Siempre con factura.</span>' +
       '<span>Antes de arrancar te armamos sin costo un análisis de cómo te encuentran hoy, comparado con otras empresas del rubro.</span></p></div>' +
       '<div class="acciones"><a class="btn btn-linea" href="' + TEST + '">Hacé el test gratis</a></div>' +

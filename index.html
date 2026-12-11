@@ -284,6 +284,28 @@ a.rubro:hover{border-color:var(--bronce)}
 .wa-flotante{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));width:56px;height:56px;border-radius:50%;background:var(--cobalto);display:grid;place-items:center;box-shadow:0 8px 22px rgba(15,30,51,.3);z-index:20;border:1px solid rgba(184,148,91,.55)}
 .wa-flotante svg{width:24px;height:24px;fill:var(--porcelana)}
 .wa-flotante:hover{background:var(--pizarra)}
+
+/* Clientes */
+.clientes{background:#fff}
+.clientes .envoltura{padding-block:34px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:24px 56px;align-items:center}
+.clientes ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;justify-content:space-around;align-items:center;gap:24px 40px}
+.clientes img{display:block;width:210px;height:auto}.clientes img.alto{width:104px;mix-blend-mode:multiply}
+.atecpe{font-family:"Times New Roman",Times,serif;font-weight:700;font-size:2.5rem;line-height:1;color:#0000FF}
+@media (max-width:860px){.clientes .envoltura{grid-template-columns:1fr}.clientes img{width:170px}.clientes img.alto{width:88px}.atecpe{font-size:2rem}}
+
+/* Fotos */
+.foto-portada{align-self:stretch;min-height:420px;position:relative}
+.foto-portada img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:30% 50%}
+.portada h1{font-size:clamp(2.5rem,5.4vw,4.6rem)}
+.ficha{margin-top:clamp(36px,5vw,56px)}.ficha li{padding-bottom:28px}
+.franja-foto{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center}
+.franja-foto img{display:block;width:100%;height:100%;min-height:320px;object-fit:cover}
+.franja-foto > div{display:grid;gap:16px}.franja-foto .acciones{margin-top:8px}
+.franja-foto p:not(.etiqueta){color:var(--tinta-suave)}.franja-foto b{color:var(--tinta)}
+.rubro-card{padding:0 0 18px;overflow:hidden}.rubro-card > *:not(img){margin-inline:18px}
+.rubro-card img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;margin-bottom:10px}
+.creditos summary{cursor:pointer}.creditos p{margin-top:8px;max-width:80ch}.creditos a{text-decoration:underline}
+@media (max-width:860px){.foto-portada{min-height:0;aspect-ratio:16/10;order:0}.franja-foto{grid-template-columns:1fr}.franja-foto img{min-height:0;aspect-ratio:16/9}}
 </style>
 </head>
 <body>
@@ -335,7 +357,7 @@ a.rubro:hover{border-color:var(--bronce)}
           <p class="etiqueta">Agencia de marketing industrial en Argentina · Sede en Mendoza</p>
           <h1>Marketing industrial para <em>empresas técnicas</em></h1>
           <p class="lema">Alineamos estrategia, comunicación y resultados.</p>
-          <p class="texto">Para empresas y pymes de construcción, metalurgia, energía, minería, petróleo y gas y servicios técnicos. Trabajamos para que tu empresa se vea sólida donde la buscan clientes y compradores: Google, LinkedIn, redes y tu web. Trabajamos de forma remota con empresas de todo el país.</p>
+          <p class="texto">Para empresas y pymes de construcción, metalurgia, energía, minería, petróleo y gas y servicios técnicos. Trabajamos para que tu empresa se vea sólida donde la buscan clientes y compradores, de forma remota en todo el país.</p>
           <div class="acciones">
             <a class="btn btn-bronce" href="#diagnostico">Pedí un diagnóstico sin costo</a>
           </div>
@@ -344,18 +366,23 @@ a.rubro:hover{border-color:var(--bronce)}
             <a class="btn btn-linea" href="test/?origen=web-portada">Hacer el test de presencia digital</a>
           </div>
         </div>
-        <svg class="circulos" viewBox="-4 0 72 64" aria-hidden="true">
-          <line class="eje" x1="-4" y1="32" x2="68" y2="32" stroke="#B8945B" stroke-width=".25"></line>
-          <circle cx="30" cy="32" r="30" fill="#0F1E33"></circle>
-          <circle class="c2" cx="38" cy="32" r="22" fill="#2E4A67"></circle>
-          <circle class="c3" cx="46" cy="32" r="14" fill="#B8945B"></circle>
-          <circle cx="60" cy="32" r=".9" fill="#F4F0E8"></circle>
-        </svg>
+        <div class="foto-portada"><img src="img/planta-cordillera.jpg" width="1400" height="1038" alt="Silo y cinta transportadora de una mina en la cordillera de San Juan, con cerros nevados de fondo" fetchpriority="high"></div>
       </div>
       <ul class="ficha" aria-label="En resumen">
-        <li><strong>Solo empresas técnicas e industriales</strong><span>Hablamos el idioma de tu rubro.</span></li>
-        <li><strong>Indicadores desde el primer mes</strong><span>Consultas, reseñas y presupuestos, medidos.</span></li>
-        <li><strong>Resultados que se pueden comprobar</strong><span>Cada avance, medido y a la vista.</span></li>
+        <li><strong>Solo empresas técnicas e industriales</strong></li>
+        <li><strong>Indicadores desde el primer mes</strong></li>
+        <li><strong>Todo queda a nombre de tu empresa</strong></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="clientes" aria-label="Empresas que confían en nosotros">
+    <div class="envoltura">
+      <p class="etiqueta">Empresas que confían en nosotros</p>
+      <ul>
+        <li><img src="img/clientes/global-agrimensura.svg" width="210" height="46" alt="Global Agrimensura"></li>
+        <li><span class="atecpe">ATECPE</span></li>
+        <li><img class="alto" src="img/clientes/vacari.png" width="310" height="290" alt="Vacari, industria metalúrgica"></li>
       </ul>
     </div>
   </section>
@@ -365,20 +392,17 @@ a.rubro:hover{border-color:var(--bronce)}
       <div class="cabeza">
         <p class="etiqueta">Lo que escuchamos</p>
         <h2>Hacés bien tu trabajo. <em>¿Se nota cuando te buscan?</em></h2>
-        <p>Es lo que más nos cuentan en las reuniones con empresas técnicas e industriales. ¿Te suena alguna?</p>
-      </div>
+        </div>
       <div class="dolores">
         <ul class="lista">
-          <li>Sabés que tenés que mostrar mejor tu empresa, pero el día a día no te deja tiempo.</li>
-          <li>Querés una buena presencia digital y no sabés a quién encargársela.</li>
-          <li>Querés trabajar para minería o Vaca Muerta y no tenés cómo presentar lo que hacés.</li>
-          <li>Vas a eventos del sector y no tenés una presentación para dejar o mandar después.</li>
-          <li>Estás certificando normas y ordenando procesos para crecer, y te das cuenta de que esa trayectoria no se ve en internet.</li>
-          <li>Trabajás por licitaciones o por contactos y, con los años, el perfil profesional de la empresa quedó de lado: no hay una web ni un LinkedIn que muestren lo que hacés.</li>
+          <li>El día a día no te deja tiempo para mostrar lo que hacés.</li>
+          <li>Querés trabajar para minería o Vaca Muerta y no tenés cómo presentarte.</li>
+          <li>Vas a eventos del sector y no tenés nada para dejar o mandar después.</li>
+          <li>Estás certificando normas y esa trayectoria no se ve en internet.</li>
         </ul>
         <aside class="dato">
           <p class="alivio">De todo esto nos encargamos nosotros.</p>
-          <p>Vos seguís con tu trabajo. Nosotros armamos tu carta de presentación digital y te mostramos cómo avanza.</p>
+          <p>Vos seguís con tu trabajo y te mostramos cómo avanza.</p>
           <a class="btn btn-bronce" href="#diagnostico">Pedí un diagnóstico sin costo</a>
         </aside>
       </div>
@@ -386,28 +410,14 @@ a.rubro:hover{border-color:var(--bronce)}
   </section>
 
   <section class="seccion oportunidad" id="mineria-energia">
-    <div class="envoltura">
-      <div class="cabeza">
+    <div class="envoltura franja-foto">
+      <img src="img/pozos.jpg" width="900" height="506" loading="lazy" alt="Equipos de bombeo de petróleo en Lunlunta, Mendoza, con cerros de fondo">
+      <div>
         <p class="etiqueta">Minería y Vaca Muerta</p>
         <h2>Antes de pedirte un presupuesto, <em>te van a buscar</em></h2>
-        <p>El desarrollo minero en Mendoza y la actividad en Vaca Muerta, que también llega al sur de la provincia, están generando demanda de proveedores. Metalmecánica, mantenimiento, transporte, ingeniería, servicios ambientales, construcción, logística: muchas empresas quieren participar, con las operadoras o como subcontratistas.</p>
-      </div>
-      <div class="oport-grid">
-        <div class="realidad">
-          <h3>Lo que define si entrás</h3>
-          <p>Tu capacidad técnica, tus certificaciones, tu historial de seguridad y tu precio. La presencia digital no reemplaza nada de eso.</p>
-          <h3>Lo que hace la presencia digital</h3>
-          <p>Lo muestra. Cuando un área de compras o un contratista recibe tu nombre, lo primero que hace es buscarte. Si encuentra una web desactualizada, un perfil vacío o nada, la empresa pierde puntos antes de cotizar.</p>
-        </div>
-        <div>
-          <p class="etiqueta">Qué preparamos para esta etapa</p>
-          <ul class="prepara">
-            <li><h3>Presentación de capacidades</h3><p>Web y dossier con servicios, equipos, obras realizadas, certificaciones y referencias, ordenados como los revisa un área de compras.</p></li>
-            <li><h3>LinkedIn de la empresa y de quienes la representan</h3><p>El canal donde se mueven compradores, ingenieros y contratistas. Perfiles completos y publicaciones sobre trabajos reales.</p></li>
-            <li><h3>Material para eventos y reuniones comerciales</h3><p>Presentación, ficha técnica y mensajes coherentes en todos los canales, listos para cuando te los pidan.</p></li>
-          </ul>
-          <p class="mas-rubro">Más sobre <a href="marketing-mineria/">marketing para minería</a>, <a href="marketing-oil-and-gas/">marketing para oil &amp; gas</a> y <a href="marketing-constructoras/">marketing para constructoras</a>.</p>
-        </div>
+        <p>Tu capacidad, tus certificaciones y tu precio definen si entrás. La presencia digital muestra tu capacidad y tus certificaciones cuando el área de compras recibe tu nombre.</p>
+        <p><b>Kit Proveedor:</b> web, ficha de Google, manual de la empresa con criterio ISO, presentación para ferias y lista de documentación para el alta.</p>
+        <div class="acciones"><a class="btn btn-bronce" href="ficha/#kit-proveedor">Ver el Kit Proveedor</a></div>
       </div>
     </div>
   </section>
@@ -419,11 +429,8 @@ a.rubro:hover{border-color:var(--bronce)}
         <h2>Empresas que trabajan bien, <em>pero no se ven</em></h2>
       </div>
       <div class="cuerpo">
-        <p>Alinea surge de algo que vemos una y otra vez: empresas técnicas e industriales con años de trabajo bien hecho que, cuando alguien las busca en Google, casi no aparecen. Tienen clientes, equipos y experiencia, pero su presencia digital no refleja nada de eso.</p>
-        <p>Los motivos se repiten. Quienes conducen la empresa, sean dueños, socios o gerencia, están en la operación y el marketing queda para después. A veces lo toma alguien del equipo por iniciativa propia, con muchas ganas pero sin tiempo ni método. Y las agencias generalistas no entienden cómo compra este cliente: con presupuestos, plazos de obra, requisitos técnicos y confianza construida en el tiempo.</p>
-        <p class="cita">Alinea viene a cerrar esa distancia.</p>
+        <p>Años de trabajo bien hecho que casi no aparecen en Google. Quienes conducen la empresa están en la operación y el marketing queda para después.</p>
         <p>Traducimos lo técnico en mensajes claros: qué hacés, cómo lo hacés y por qué conviene elegirte. <strong>Alineamos lo que tu empresa hace con lo que comunica.</strong></p>
-        <p>Trabajamos solo con este tipo de empresas para que <strong>su calidad se vea donde la buscan</strong>, que las consultas que llegan no se pierdan y que cada acción tenga un indicador para saber si funcionó. Si en tu equipo ya hay alguien a cargo, trabajamos con esa persona y le damos un plan y un método.</p>
       </div>
     </div>
   </section>
@@ -436,16 +443,16 @@ a.rubro:hover{border-color:var(--bronce)}
         <p>Se empieza por el diagnóstico y se suma cada etapa cuando la anterior está funcionando.</p>
       </div>
       <ol class="etapas">
-        <li><span class="ico-etapa"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="6"/><path d="M15.5 15.5L20 20"/></svg></span><span class="paso">ETAPA 1</span><h3>Diagnóstico de presencia digital</h3><span class="gratis">Sin costo</span><p>Revisión de tu ficha de Google, redes, web y reputación, con un informe de lo que funciona y lo que falta.</p></li>
-        <li><span class="ico-etapa"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v10H9.5L5 19v-4H4z"/></svg></span><span class="paso">ETAPA 2</span><h3>Redes sociales</h3><p>Instagram para mostrar obras y proyectos. LinkedIn para llegar a empresas, contratistas y responsables de compras.</p></li>
-        <li><span class="ico-etapa"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-6-5.6-6-10.5a6 6 0 0 1 12 0C18 15.4 12 21 12 21z"/><circle cx="12" cy="10.5" r="2.2"/></svg></span><span class="paso">ETAPA 3</span><h3>Google y Maps</h3><p>Ficha completa, reseñas y posicionamiento para aparecer en búsquedas locales de tu rubro.</p></li>
-        <li><span class="ico-etapa"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="12" rx="1"/><path d="M9 20h6M12 16.5V20"/></svg></span><span class="paso">ETAPA 4</span><h3>Web</h3><p>Clara, rápida y preparada para buscadores e inteligencia artificial, con servicios, capacidades y certificaciones explicados como los busca tu cliente.</p></li>
-        <li><span class="ico-etapa"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M13 3L5 13.5h6L10 21l8-10.5h-6z"/></svg></span><span class="paso">ETAPA 5</span><h3>Automatización con IA</h3><p>En una charla de diagnóstico detectamos qué tareas te frenan cada día y las agilizamos con inteligencia artificial: documentación y vencimientos, presupuestos y consultas. La IA prepara y una persona de tu equipo revisa.</p></li>
+        <li><span class="ico-etapa"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="6"/><path d="M15.5 15.5L20 20"/></svg></span><span class="paso">ETAPA 1</span><h3>Diagnóstico de presencia digital</h3><span class="gratis">Sin costo</span><p>Un informe de lo que funciona y lo que falta.</p></li>
+        <li><span class="ico-etapa"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v10H9.5L5 19v-4H4z"/></svg></span><span class="paso">ETAPA 2</span><h3>Redes sociales</h3><p>Instagram para mostrar obras. LinkedIn para llegar a quien compra.</p></li>
+        <li><span class="ico-etapa"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-6-5.6-6-10.5a6 6 0 0 1 12 0C18 15.4 12 21 12 21z"/><circle cx="12" cy="10.5" r="2.2"/></svg></span><span class="paso">ETAPA 3</span><h3>Google y Maps</h3><p>Ficha completa y reseñas, para aparecer cuando buscan tu rubro.</p></li>
+        <li><span class="ico-etapa"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="12" rx="1"/><path d="M9 20h6M12 16.5V20"/></svg></span><span class="paso">ETAPA 4</span><h3>Web</h3><p>Clara, rápida y preparada para buscadores e inteligencia artificial.</p></li>
+        <li><span class="ico-etapa"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M13 3L5 13.5h6L10 21l8-10.5h-6z"/></svg></span><span class="paso">ETAPA 5</span><h3>Automatización con IA</h3><p>Vencimientos, documentación y presupuestos. La IA prepara y una persona de tu equipo revisa.</p></li>
       </ol>
       <h3 class="abanico-titulo">También hacemos</h3>
       <div class="principios abanico">
-        <div><h3>Marca</h3><p>Identidad de marca, manual, papelería y aplicaciones en vehículos, uniformes y cartelería de obra.</p></div>
-        <div><h3>Publicidad digital</h3><p>Campañas en Google y Meta, con seguimiento de cada consulta y costo por contacto.</p></div>
+        <div><h3>Marca</h3><p>Logo, manual, vehículos, uniformes y cartelería de obra.</p></div>
+        <div><h3>Publicidad digital</h3><p>Campañas en Google y Meta, con el costo de cada contacto a la vista.</p></div>
         <div><h3>Material comercial</h3><p>Dossier de capacidades y kit para eventos y reuniones comerciales.</p></div>
       </div>
     </div>
@@ -458,17 +465,17 @@ a.rubro:hover{border-color:var(--bronce)}
         <h2>Primero medimos. <em>Después proponemos.</em></h2>
       </div>
       <div class="principios">
-        <div><h3>Línea base antes de empezar</h3><p>Registramos cuántas consultas, reseñas y presupuestos tenés hoy. Sin ese punto de partida no se puede saber si algo mejoró.</p></div>
-        <div><h3>Indicadores acordados</h3><p>Definimos qué vamos a medir con quien lleve el tema en tu empresa: dueños, socios, gerencia o la persona del equipo a cargo. Lo revisamos cada mes, con un informe claro.</p></div>
-        <div><h3>Te mostramos qué funciona</h3><p>El cierre de cada venta depende también de tu atención y tu posventa. Nuestro compromiso es medir cada acción y mostrarte qué da resultado.</p></div>
+        <div><h3>Línea base antes de empezar</h3><p>Registramos cuántas consultas, reseñas y presupuestos tenés hoy.</p></div>
+        <div><h3>Indicadores acordados</h3><p>Acordamos con vos qué medir y lo revisamos cada mes, con un informe claro.</p></div>
+        <div><h3>Te mostramos qué funciona</h3><p>Medimos cada acción y te mostramos cuál da resultado.</p></div>
       </div>
       <div class="rubros-bloque" aria-label="Rubros con los que trabajamos">
         <p class="etiqueta">Con quién trabajamos</p>
         <div class="rubros-grid">
-          <a class="rubro-card" href="marketing-industrial/"><span class="rubro-ico"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="2.6"/><circle cx="12" cy="12" r="6"/><path stroke-width="2.6" stroke-linecap="butt" d="M12 3.4v2.6M12 18v2.6M3.4 12h2.6M18 12h2.6M5.9 5.9l1.8 1.8M16.3 16.3l1.8 1.8M5.9 18.1l1.8-1.8M16.3 7.7l1.8-1.8"/></svg></span><h3>Industria y metalurgia</h3><p>Metalúrgicas, talleres, ingeniería y servicios técnicos.</p><span class="ver">Ver más</span></a>
-          <a class="rubro-card" href="marketing-mineria/"><span class="rubro-ico"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 16.5V15a7.5 7.5 0 0 1 15 0v1.5"/><path d="M2.5 16.5h19"/><path d="M9.5 8.2c.6 1.9.9 4.3.9 6.8M14.5 8.2c-.6 1.9-.9 4.3-.9 6.8"/><rect x="10.4" y="10.2" width="3.2" height="2.6" rx=".8"/></svg></span><h3>Minería</h3><p>Empresas del rubro minero y empresas que prestan servicios a la minería.</p><span class="ver">Ver más</span></a>
-          <a class="rubro-card" href="marketing-oil-and-gas/"><span class="rubro-ico"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 21L12 3l4 18"/><path d="M5 21h14"/><path d="M9.3 15.5h5.4M10.5 10h3"/><path d="M9.3 15.5l4.2-5.5M14.7 15.5l-4.2-5.5"/></svg></span><h3>Petróleo y gas</h3><p>Servicios para operadoras y contratistas de toda la Argentina.</p><span class="ver">Ver más</span></a>
-          <a class="rubro-card" href="marketing-constructoras/"><span class="rubro-ico"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 21V4"/><path d="M4 21h6"/><path d="M7 5h13"/><path d="M7 9l4-4"/><path d="M17 5v5"/><path d="M17 10v2a1.6 1.6 0 1 1-1.6 1.6"/></svg></span><h3>Construcción</h3><p>Constructoras y empresas de obra pública y privada.</p><span class="ver">Ver más</span></a>
+          <a class="rubro-card" href="marketing-industrial/"><img src="img/taller.jpg" width="720" height="480" loading="lazy" alt="Operario con casco y camión frente a un taller en la mina Veladero, San Juan"><h3>Industria y metalurgia</h3><p>Metalúrgicas, talleres, ingeniería y servicios técnicos.</p><span class="ver">Ver más</span></a>
+          <a class="rubro-card" href="marketing-mineria/"><img src="img/perforadora.jpg" width="720" height="480" loading="lazy" alt="Perforadora en la nieve, en la mina Veladero, San Juan"><h3>Minería</h3><p>Empresas del rubro minero y empresas que prestan servicios a la minería.</p><span class="ver">Ver más</span></a>
+          <a class="rubro-card" href="marketing-oil-and-gas/"><img src="img/tanque.jpg" width="720" height="480" loading="lazy" alt="Tanque de una planta de gas en Tratayén, Neuquén"><h3>Petróleo y gas</h3><p>Servicios para operadoras y contratistas de toda la Argentina.</p><span class="ver">Ver más</span></a>
+          <a class="rubro-card" href="marketing-constructoras/"><img src="img/topadora.jpg" width="720" height="480" loading="lazy" alt="Topadora haciendo movimiento de suelos"><h3>Construcción</h3><p>Constructoras y empresas de obra pública y privada.</p><span class="ver">Ver más</span></a>
         </div>
         <p class="rubros-tambien">También trabajamos con empresas de energía e instalaciones.</p>
       </div>
@@ -482,8 +489,7 @@ a.rubro:hover{border-color:var(--bronce)}
         <p class="etiqueta">El estudio</p>
         <h2>Una agencia que conoce <em>cómo funciona una pyme</em></h2>
         <p>Estudio Alinea fue fundado en Mendoza por Pamela Fredes, con experiencia en marketing digital y desarrollo web desde 2020 en proyectos de distintos rubros.</p>
-        <p>La gestión de una pyme forma parte de esa experiencia. Por eso el estudio trabaja con los tiempos y las prioridades de una empresa en plena operación: decisiones concretas y cada inversión justificada con datos.</p>
-        <p>Una trayectoria de doce años en la docencia define el método de trabajo: explicar con claridad qué se va a hacer, por qué y cómo se va a medir.</p>
+        <p>Explicamos con claridad qué se va a hacer, por qué y cómo se va a medir.</p>
         <div class="firma"><b><a href="https://www.linkedin.com/in/pamela-fredes/" target="_blank" rel="noopener">Pamela Fredes</a></b><span>Fundadora y directora</span></div>
       </div>
     </div>
@@ -601,6 +607,7 @@ a.rubro:hover{border-color:var(--bronce)}
   </div>
   <div class="envoltura pie-inferior">
     <p><span class="pie-etq">Trabajá con nosotros</span> Si te interesa sumarte al estudio, mandanos tu CV y portfolio a <a href="mailto:rrhh@estudioalinea.com.ar"><b>rrhh@estudioalinea.com.ar</b></a></p>
+    <details class="creditos"><summary>Créditos de las fotos</summary><p>Wikimedia Commons, recortadas. <a href="https://commons.wikimedia.org/wiki/File:Producci%C3%B3n_Minera_en_la_Cordillera_de_los_Andes%2C_prov._de_San_Juan.jpg" target="_blank" rel="noopener">Producción Minera en la Cordillera de los Andes, prov. de San Juan</a>, de Ferjacon (<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.es" target="_blank" rel="noopener">CC BY-SA 4.0</a>). <a href="https://commons.wikimedia.org/wiki/File:Pozos_petroleros_Lunlunta.jpg" target="_blank" rel="noopener">Pozos petroleros Lunlunta</a>, de Malvinero10 (<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.es" target="_blank" rel="noopener">CC BY-SA 4.0</a>). <a href="https://commons.wikimedia.org/wiki/File:Instalaciones_de_la_mina_Veladero_%28San_Juan_-_Argentina%29.jpg" target="_blank" rel="noopener">Instalaciones de la mina Veladero (San Juan - Argentina)</a>, de Antonio Gritta (<a href="https://creativecommons.org/licenses/by/3.0/deed.es" target="_blank" rel="noopener">CC BY 3.0</a>). <a href="https://commons.wikimedia.org/wiki/File:Perforadora_en_la_Mina_Veladero_%28San_Juan_-_Argentina%29.jpg" target="_blank" rel="noopener">Perforadora en la Mina Veladero (San Juan - Argentina)</a>, de Antonio Gritta (<a href="https://creativecommons.org/licenses/by/3.0/deed.es" target="_blank" rel="noopener">CC BY 3.0</a>). <a href="https://commons.wikimedia.org/wiki/File:Planta_de_acondicionamiento_de_TGS_en_Tratay%C3%A9n%2C_Neuqu%C3%A9n.jpg" target="_blank" rel="noopener">Planta de acondicionamiento de TGS en Tratayén, Neuquén</a>, de Scipadilla (<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.es" target="_blank" rel="noopener">CC BY-SA 4.0</a>). <a href="https://commons.wikimedia.org/wiki/File:Movimiento_de_Suelo_-_Atlas.jpg" target="_blank" rel="noopener">Movimiento de Suelo - Atlas</a>, de Argentinaprofunda (<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.es" target="_blank" rel="noopener">CC BY-SA 4.0</a>).</p></details>
     <span>Mendoza · Argentina · © 2026 Estudio Alinea · <a href="ficha/">Ficha de la empresa y precios</a> · <a href="privacidad/">Política de privacidad</a></span>
   </div>
 </footer>

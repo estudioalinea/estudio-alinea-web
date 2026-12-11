@@ -1,0 +1,45 @@
+# Cada vez que se publica, avisa a Bing y a los buscadores que usan IndexNow qué páginas cambiaron.
+# La clave es pública por diseño: es el archivo 28398a8860282afb3c44c3602d8be89a.txt de la raíz del sitio.
+name: Avisar a los buscadores
+
+on:
+  push:
+    branches: [main]
+    paths: ["**/*.html", "index.html"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  indexnow:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Avisar
+        env:
+          CLAVE: 28398a8860282afb3c44c3602d8be89a
+          ANTES: ${{ github.event.before }}
+        run: |
+          set -u
+          SITIO=https://estudioalinea.com.ar
+          if [ -n "$ANTES" ] && git cat-file -e "$ANTES" 2>/dev/null; then
+            git diff --name-only --diff-filter=AM "$ANTES" HEAD -- '*.html' > cambios.txt
+          else
+            git ls-files '*.html' > cambios.txt
+          fi
+          # Solo páginas que están en el sitemap
+          grep 'index.html$' cambios.txt | sed -E "s#^(.*/)?index.html\$#$SITIO/\1#" | while read -r u; do
+            grep -qF "<loc>$u</loc>" sitemap.xml && echo "$u"; done > urls.txt || true
+          cat urls.txt
+          [ -s urls.txt ] || { echo "Nada para avisar"; exit 0; }
+          # Espera a que GitHub Pages publique
+          sleep 90
+          curl -sf --retry 5 --retry-delay 20 --retry-all-errors "$SITIO/$CLAVE.txt" | grep -qF "$CLAVE" || { echo "::error::No se lee la clave en el sitio"; exit 1; }
+          jq -Rn --arg k "$CLAVE" '{host:"estudioalinea.com.ar",key:$k,keyLocation:("https://estudioalinea.com.ar/"+$k+".txt"),urlList:[inputs]}' urls.txt > envio.json
+          codigo=$(curl -s -o respuesta.txt -w '%{http_code}' -H 'Content-Type: application/json; charset=utf-8' --data @envio.json https://api.indexnow.org/indexnow)
+          echo "IndexNow respondió $codigo"; cat respuesta.txt
+          case "$codigo" in 200|202) ;; *) echo "::error::IndexNow respondió $codigo"; exit 1;; esac

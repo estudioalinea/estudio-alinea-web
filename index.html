@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Agencia de marketing industrial | Mendoza, Argentina | Estudio Alinea</title>
+<title>Agencia de marketing industrial | Que compras te encuentre | Estudio Alinea</title>
 <meta name="description" content="Marketing industrial para empresas y pymes de construcción, metalurgia, energía, minería y petróleo y gas. Web, Google, SEO y GEO, y Kit Proveedor para minería y Vaca Muerta.">
 <link rel="canonical" href="https://estudioalinea.com.ar/">
 <meta property="og:type" content="website">
@@ -424,6 +424,55 @@ button.pz:focus-visible{outline:3px solid var(--bronce);outline-offset:4px}
 @media (prefers-reduced-motion:reduce){button.pz,.carr li,.mes span,.rf img{transition:none!important}}
 .org-r button{width:calc(100% + 16px)}
 @media (max-width:640px){.p-logos .envoltura{padding-bottom:20px}.p-ej-osc{padding-inline:16px}}
+/* ===== Orden: una sola escala de letras, una sola grilla, botones siempre debajo del texto ===== */
+.banda,.kit{padding-block:clamp(56px,6.4vw,92px)}
+.banda h2,.kit h2,.diagnostico h2{font-size:clamp(2rem,3.2vw,2.75rem);line-height:1.08;text-wrap:balance}
+.banda p,.kit p,.p-intro p,.prov-cab p,.quien p,.kit-cab p{font-size:1rem;line-height:1.6}
+.duo .txt h3,.duo.ia-duo .txt h3,.sg h3,.listo h3,.r-tit,.prov-dos .hecho,.k-cta h3{font-family:var(--f-display);font-weight:500;font-size:clamp(1.5rem,2.1vw,1.8rem)!important;line-height:1.18}
+.prov-dos h3,.piezas h3,.cuatro h3,.cuatro-s h3{font-size:1.08rem;line-height:1.35}
+.prov-cab,.p-intro,.kit-cab{display:grid;grid-template-columns:minmax(0,1fr);gap:14px;justify-items:start;margin-bottom:clamp(32px,3.6vw,48px)}.prov-cab > *,.p-intro > *{max-width:68ch}.kit-cab p{margin-top:14px;max-width:68ch}.kit-cab .elige{margin-top:8px}
+.duo,.duo.ia-duo,.prov-dos,.sg,.cuatro-s{grid-template-columns:repeat(2,minmax(0,1fr));gap:40px clamp(36px,5vw,64px)}
+.duo{align-items:center}.duo .txt{gap:16px}.btn{min-width:0}
+/* Portada */
+.p-hero::after{display:none}
+.p-hero-in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);gap:clamp(36px,4.6vw,64px);align-items:center;padding-block:clamp(52px,6vw,88px)}
+.p-hero-txt{display:grid;grid-template-columns:minmax(0,1fr);gap:20px;padding:0;align-items:start}
+.p-hero h1{font-size:clamp(2.5rem,4.1vw,3.6rem);line-height:1.04;text-wrap:balance}.p-hero .p-hero-txt p{font-size:1.06rem;line-height:1.6;max-width:46ch}.p-hero .acciones{margin-top:8px;gap:12px}
+.p-hero .fila{width:100%;padding:0;gap:0;justify-content:space-between}
+.p-hero .pz-manual{width:23%;margin-right:-11%;z-index:2}.p-hero .pz-nb{width:80%;padding:0 4%}.p-hero .pz-tel{width:17%;margin-left:-13%;z-index:2}
+.p-hero .fila.con .pz[aria-pressed=true]{scale:1.22}.p-hero .fila.con .pz-nb[aria-pressed=true]{scale:1.04}
+.p-hero .p-ej{position:static;margin-top:22px}
+/* Empresas */
+.p-logos .envoltura{padding-block:clamp(36px,3.6vw,52px)}.p-logos h2{font-size:clamp(1.3rem,1.7vw,1.5rem);margin-bottom:20px}
+.p-logos .carr{max-width:860px}.p-logos .carr ul,.p-logos .carr li{height:150px}.p-logos .carr li{width:min(290px,58vw)}.p-logos .carr img{width:min(200px,100%)}.p-logos .carr img.alto{height:108px}.atecpe{font-size:1.9rem}.c-fl{width:44px;height:44px}
+/* Proveedores */
+.listo{margin-top:clamp(36px,4vw,52px);padding:clamp(24px,3vw,40px);gap:20px}
+/* Kit: seis lugares iguales */
+.piezas,.piezas li,.piezas .k-web,.piezas .k-man,.piezas .k-feria,.piezas li:nth-child(3),.piezas li:nth-child(5){grid-column:auto}
+.piezas{grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 24px}
+.k-esc{height:250px;margin-bottom:16px}.k-esc .nb{width:74%;margin-top:-6px}.k-esc .tapa{height:196px}.k-esc .tel,.piezas li:nth-child(3) .tel{width:100px;align-self:center;margin:0}
+.k-feria .f1{width:66%;left:5%;top:12%}.k-feria .f2{height:66%;right:6%;top:22%}.k-feria .f3{width:38%;left:14%;bottom:10%}
+.k-cta{background:#1A2B45;padding:28px;display:grid;align-content:center;gap:12px;justify-items:start}.piezas .k-cta p{margin:0}.k-cta .acciones{margin-top:8px;display:grid;justify-items:start;gap:6px}
+/* Dibujos con la misma medida */
+.esc-marca{aspect-ratio:16/10}.m-a svg{width:clamp(44px,5vw,64px)}.m-a b{font-size:clamp(1.5rem,3vw,2.3rem)}.m-b svg{width:44px}.m-c b{font-size:2.4rem}.m-d i{width:clamp(20px,2.4vw,32px)}.esc-marca > div{gap:10px}
+.esc-web{padding:0 6% 9%}.wa-msj{padding:12px 16px;font-size:.82rem}
+.esc-ia{grid-template-columns:minmax(0,.62fr) minmax(0,1fr);gap:22px}.charla{font-size:.9rem}
+.sg{margin-bottom:clamp(40px,4.6vw,64px)}
+.nb-cal{max-width:900px}.mes span{height:38px}.p-ej-osc{margin-top:28px}
+.cuatro li::before{font-size:2.6rem;margin-bottom:8px}.rf span{aspect-ratio:1/1}.rf h4{font-size:1.35rem}
+.quien{grid-template-columns:minmax(0,168px) minmax(0,1fr);gap:clamp(28px,5vw,64px)}
+.diagnostico .envoltura{padding-block:clamp(56px,6.4vw,92px)}
+@media (max-width:980px){.piezas{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:860px){.p-hero-in,.duo,.duo.ia-duo,.quien{grid-template-columns:minmax(0,1fr)}.p-hero-in{gap:40px;padding-block:44px 30px}.quien .iso-grande{max-width:104px}.nb-cal{max-width:420px}}
+@media (max-width:640px){.prov-dos,.sg,.cuatro-s{grid-template-columns:minmax(0,1fr);gap:32px}.p-hero .acciones .btn{width:100%}.p-logos .carr ul,.p-logos .carr li{height:130px}.p-logos .carr img.alto{height:94px}.atecpe{font-size:1.6rem}.esc-ia{grid-template-columns:minmax(0,1fr)}.esc-ia .tel{width:44%}}
+@media (max-width:560px){.piezas{grid-template-columns:minmax(0,1fr)}.k-esc{height:230px}}
+.p-hero .pz-manual{width:21%;margin-right:-6%}.p-hero .pz-nb{width:79%;padding:0 3.5%}.p-hero .pz-tel{width:16.5%;margin-left:-11.500%}
+@media (min-width:1081px){.p-hero .acciones{flex-wrap:nowrap}.p-hero .acciones .btn{padding-inline:20px;white-space:nowrap}}
+/* Tipografía: EB Garamond solo en el título principal y en el de cada sección; todo lo demás, Montserrat */
+main h3,main h4,.diagnostico h3,.formulario h2,.formulario h3,.p-logos h2,.listo h3,.r-tit,.prov-dos .hecho,.k-cta h3,.duo .txt h3,.duo.ia-duo .txt h3,.sg h3,.rf h4,.cuatro li::before{font-family:var(--f-sans)!important;font-weight:600!important;letter-spacing:-.01em}
+.duo .txt h3,.duo.ia-duo .txt h3,.sg h3,.listo h3,.r-tit,.k-cta h3{font-size:clamp(1.2rem,1.6vw,1.4rem)!important;line-height:1.35}
+.prov-dos .hecho{font-size:clamp(1.12rem,1.45vw,1.25rem)!important;line-height:1.45}.prov-dos h3{font-size:.95rem;color:var(--bronce-texto)}
+.p-logos h2{font-size:1.1rem!important;line-height:1.4}.rf h4{font-size:1.08rem}.cuatro li::before{font-size:1.9rem}.formulario h2,.formulario h3{font-size:1.25rem!important}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cómo me preparo para ser proveedor minero?", "acceptedAnswer": {"@type": "Answer", "text": "Cada minera y cada provincia tiene su propio procedimiento. En general te piden datos fiscales, seguros, habilitaciones, certificaciones, equipos, personal y antecedentes de obra. El alta la hace tu empresa, con su contador. Nosotros dejamos lista la presentación: web, ficha de Google, manual de la empresa con criterio ISO y lista de documentación."}}, {"@type": "Question", "name": "¿Qué conviene tener listo para ser proveedor en Vaca Muerta?", "acceptedAnswer": {"@type": "Answer", "text": "Los antecedentes, las certificaciones, los equipos y la documentación al día, en un formato que el área de compras pueda revisar rápido. Cada operadora define sus requisitos. Neuquén, además, tiene una certificación para empresas locales. Los trabajos se adjudican por licitación o por pedido de cotización: nuestro trabajo es que tu empresa se vea clara y completa cuando la evalúan."}}, {"@type": "Question", "name": "¿Para qué servicios trabajan?", "acceptedAnswer": {"@type": "Answer", "text": "Para empresas y pymes que hacen metalmecánica, estructuras metálicas, montaje industrial, obra civil, movimiento de suelos, instalaciones eléctricas, mantenimiento industrial, transporte, ensayos no destructivos, tratamientos térmicos, topografía, ingeniería, energía solar y servicios a pozos. Trabajamos a distancia con todo el país: Mendoza, San Juan, Neuquén, Río Negro, Santa Cruz, Catamarca, Salta, Jujuy y más."}}, {"@type": "Question", "name": "¿Qué diferencia hay entre SEO y GEO?", "acceptedAnswer": {"@type": "Answer", "text": "SEO es ordenar tu información para que te encuentren en buscadores como Google. GEO es ordenarla para que la entiendan los asistentes de inteligencia artificial, como ChatGPT o Gemini. Comparten la misma base: información clara, verdadera y completa sobre lo que hace tu empresa."}}, {"@type": "Question", "name": "¿Cómo sé si mi empresa aparece cuando le preguntan a una IA?", "acceptedAnswer": {"@type": "Answer", "text": "Preguntale por tu servicio y tu provincia, sin escribir el nombre de tu empresa. Las respuestas cambian según el asistente y el momento, por eso conviene repetir la prueba. En el diagnóstico sin costo la hacemos nosotros y te comparamos con dos empresas de tu rubro."}}, {"@type": "Question", "name": "¿Cómo cuidan la seguridad de la web y de los datos?", "acceptedAnswer": {"@type": "Answer", "text": "Revisamos la web antes de publicarla para reducir el riesgo de hackeos y caídas. Con el mantenimiento, la controlamos para que siga funcionando y protegida. El dominio, la web y la ficha quedan a nombre de tu empresa."}}]}</script>
 </head>
@@ -508,18 +557,19 @@ button.pz:focus-visible{outline:3px solid var(--bronce);outline-offset:4px}
 </defs></svg>
 <main>
   <section class="p-hero" id="inicio">
-    <div class="envoltura p-hero-txt">
-      <div><h1>Marketing industrial para empresas técnicas</h1></div>
-      <div class="p-hero-lado"><p>Tu empresa trabaja bien. Alineamos su marca, su web, su ficha de Google y sus documentos para que se note. Para empresas y pymes que quieren ser proveedoras en minería, Vaca Muerta y oil and gas, y para las de construcción, metalurgia y energía.</p>
-        <div class="acciones"><a class="btn btn-bronce" href="#diagnostico">Pedí un diagnóstico sin costo</a><a class="p-link claro" href="test/?origen=web-portada">Hacer el test de 1 minuto</a></div></div>
-    </div>
+    <div class="envoltura p-hero-in">
+      <div class="p-hero-txt"><h1>Marketing industrial para empresas técnicas</h1>
+        <p>Tu empresa trabaja bien. Hacemos que se note: marca, web, ficha de Google y documentos en orden, para proveedores de minería, Vaca Muerta y oil and gas, construcción, metalurgia y energía.</p>
+        <div class="acciones"><a class="btn btn-bronce" href="#diagnostico">Pedí un diagnóstico sin costo</a><a class="btn btn-linea" href="test/?origen=web-portada">Hacer el test de 1 minuto</a></div></div>
+      <div class="p-hero-mk">
     <div class="fila" role="group" aria-label="Una empresa de ejemplo con la misma marca en todas sus piezas. Tocá una para verla de cerca">
       <button type="button" class="pz pz-manual" aria-pressed="false" aria-label="Manual de la empresa con criterio ISO" data-t="Manual de la empresa con criterio ISO"><svg viewBox="0 0 300 400"><use href="#s-manual"/></svg></button>
       <button type="button" class="pz pz-nb" aria-pressed="false" aria-label="Web que recibe pedidos de cotización" data-t="Web que recibe pedidos de cotización"><span class="nb"><svg viewBox="0 0 800 500"><use href="#s-web"/></svg></span></button>
       <button type="button" class="pz pz-tel" aria-pressed="false" aria-label="Ficha de Google con servicios, horarios y zona" data-t="Ficha de Google con servicios, horarios y zona"><span class="tel"><svg viewBox="0 0 300 600"><use href="#s-ficha"/></svg></span></button>
-      <button type="button" class="pz pz-hoja" aria-pressed="false" aria-label="Hoja de presentación para ferias y reuniones" data-t="Hoja de presentación para ferias y reuniones"><svg viewBox="0 0 300 400"><use href="#s-hoja"/></svg></button>
     </div>
     <p class="p-ej" aria-live="polite">Empresa de ejemplo. Tocá una pieza para verla de cerca.</p>
+      </div>
+    </div>
   </section>
 
   <section class="p-logos" role="region" aria-roledescription="carrusel" aria-label="Empresas que confían en nosotros">
@@ -565,9 +615,8 @@ button.pz:focus-visible{outline:3px solid var(--bronce);outline-offset:4px}
         <li><div class="k-esc"><div class="tel"><svg viewBox="0 0 300 600"><use href="#s-ficha"/></svg></div></div><h3>Ficha de Google</h3><p>Lo que ve el área de compras cuando busca tu nombre en Google.</p></li>
         <li class="k-feria"><div class="k-esc"><svg class="f1" viewBox="0 0 480 270"><use href="#s-pres"/></svg><svg class="f2" viewBox="0 0 300 400"><use href="#s-hoja"/></svg><svg class="f3" viewBox="0 0 340 200"><use href="#s-tarjeta"/></svg></div><h3>Kit para ferias y reuniones</h3><p>Presentación corta, hoja de una página y tarjeta con QR a tu web.</p></li>
         <li><div class="k-esc"><svg class="tapa" viewBox="0 0 300 400"><use href="#s-lista"/></svg></div><h3>Lista de documentación</h3><p>Qué papeles tener al día para el alta y qué vence cuándo.</p></li>
+        <li class="k-cta"><h3>¿Lo querés para tu empresa?</h3><p>El alojamiento de la web está incluido. El kit completo suma más secciones en la web y el dossier de capacidades.</p><div class="acciones"><a class="btn btn-bronce" data-wa href="https://wa.me/5492617165352?text=Hola%2C%20quiero%20saber%20m%C3%A1s%20del%20Kit%20Proveedor%20para%20miner%C3%ADa" target="_blank" rel="noopener">Pedir el Kit Proveedor</a><a class="p-link claro" href="ficha/#kit-proveedor">Ver el detalle de cada kit</a></div></li>
       </ul>
-      <div class="kit-pre"><p>El alojamiento de la web está incluido. También hay un kit completo, que suma más secciones en la web y el dossier de capacidades.</p>
-        <div class="acciones"><a class="btn btn-bronce" data-wa href="https://wa.me/5492617165352?text=Hola%2C%20quiero%20saber%20m%C3%A1s%20del%20Kit%20Proveedor%20para%20miner%C3%ADa" target="_blank" rel="noopener">Pedir el Kit Proveedor</a><a class="p-link claro" href="ficha/#kit-proveedor">Ver el detalle de cada kit</a></div></div>
       <p class="kit-nota">El manual ordena la empresa con criterio ISO. La certificación la da un organismo certificador.</p>
     </div>
   </section>
@@ -586,12 +635,12 @@ button.pz:focus-visible{outline:3px solid var(--bronce);outline-offset:4px}
   </section>
 
   <section class="banda niebla">
-    <div class="envoltura duo inv">
+    <div class="envoltura duo">
+      <div class="txt"><h3>Web que recibe pedidos de cotización</h3><p>Servicios, equipos, obras y certificaciones explicados en simple. Quien quiere trabajar con vos completa los datos y te llega el pedido armado.</p><p>La preparamos por dentro para que Google y los asistentes de IA la lean y la entiendan: posicionamiento SEO y GEO.</p><ul class="t-lista"><li>Rápida y clara en el celular</li><li>Con pedido de cotización que llega a tu WhatsApp</li><li>Revisada en seguridad antes de publicarla</li><li>A nombre de tu empresa</li></ul></div>
       <div class="esc esc-web" role="img" aria-label="Web de la empresa de ejemplo y el pedido de cotización que llega por WhatsApp">
         <div class="nb"><svg viewBox="0 0 800 500"><use href="#s-web"/></svg></div>
         <div class="wa-msj"><b>Pedido de cotización</b><span>Servicio: estructura metálica</span><span>Medidas: 12 x 30 m</span><span>Lugar: San Juan</span></div>
       </div>
-      <div class="txt"><h3>Web que recibe pedidos de cotización</h3><p>Servicios, equipos, obras y certificaciones explicados en simple. Quien quiere trabajar con vos completa los datos y te llega el pedido armado.</p><p>La preparamos por dentro para que Google y los asistentes de IA la lean y la entiendan: posicionamiento SEO y GEO.</p><ul class="t-lista"><li>Rápida y clara en el celular</li><li>Con pedido de cotización que llega a tu WhatsApp</li><li>Revisada en seguridad antes de publicarla</li><li>A nombre de tu empresa</li></ul></div>
     </div>
   </section>
 
@@ -601,16 +650,16 @@ button.pz:focus-visible{outline:3px solid var(--bronce);outline-offset:4px}
       <div class="sg"><div><h3>SEO: que te encuentren en Google</h3><p>Tus servicios, con las palabras que usa quien compra, en tu web y en tu ficha de Google, para cada zona donde trabajás.</p></div>
         <div><h3>GEO: que la IA te entienda</h3><p>La información de tu empresa, ordenada para que ChatGPT, Gemini y los agentes de IA puedan leer y entender qué hacés, dónde y con qué respaldo.</p></div></div>
       <div class="duo ia-duo">
-        <div class="esc esc-ia" role="img" aria-label="Ejemplo ilustrativo: la ficha de Google de la empresa y la respuesta de un asistente de inteligencia artificial">
-          <div class="tel"><svg viewBox="0 0 300 600"><use href="#s-ficha"/></svg></div>
-          <div class="charla"><p class="yo">Necesito tres proveedores de estructuras metálicas para una obra minera en San Juan.</p><div class="el"><span>Esta empresa trabaja en esa zona:</span><b>Tu Empresa</b><span>Corte, soldadura y montaje. Publica sus equipos, sus certificaciones y sus obras, y recibe pedidos de cotización en su web.</span></div><small>Ejemplo ilustrativo: cada asistente arma su propia respuesta.</small></div>
-        </div>
         <div class="txt"><h3>¿Tu empresa está lista para que la busque un agente de IA?</h3>
           <p>En la encuesta mundial de Forrester a compradores de empresas, el 94&nbsp;% usa IA en algún momento de la compra. <a href="https://www.forrester.com/blogs/state-of-business-buying-2026/" target="_blank" rel="noopener">Ver la fuente</a></p>
           <p>Hacé la prueba ahora. Copiá esta pregunta en ChatGPT o en Gemini y completala con tus datos:</p>
           <p class="prueba"><b>¿Qué empresas hacen [tu servicio] para minería o petróleo y gas en [tu provincia]?</b><button type="button" class="btn btn-osc" data-copiar="¿Qué empresas hacen [tu servicio] para minería o petróleo y gas en [tu provincia]?">Copiar</button></p>
           <p>Si no aparecés, en el diagnóstico sin costo te mostramos qué información falta y qué conviene ordenar primero.</p>
           <a class="p-link" href="#diagnostico">Pedir el diagnóstico sin costo</a></div>
+        <div class="esc esc-ia" role="img" aria-label="Ejemplo ilustrativo: la ficha de Google de la empresa y la respuesta de un asistente de inteligencia artificial">
+          <div class="tel"><svg viewBox="0 0 300 600"><use href="#s-ficha"/></svg></div>
+          <div class="charla"><p class="yo">Necesito tres proveedores de estructuras metálicas para una obra minera en San Juan.</p><div class="el"><span>Esta empresa trabaja en esa zona:</span><b>Tu Empresa</b><span>Corte, soldadura y montaje. Publica sus equipos, sus certificaciones y sus obras, y recibe pedidos de cotización en su web.</span></div><small>Ejemplo ilustrativo: cada asistente arma su propia respuesta.</small></div>
+        </div>
       </div>
     </div>
   </section>

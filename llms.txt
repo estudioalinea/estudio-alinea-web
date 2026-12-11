@@ -1,6 +1,6 @@
 # Estudio Alinea
 
-> Agencia de marketing para empresas y pymes técnicas e industriales de Argentina (construcción, metalurgia, energía, minería, petróleo y gas). Sede en Mendoza, trabajo remoto con todo el país. Hace webs técnicas, fichas de Google, dossiers de capacidades, LinkedIn de empresa y automatizaciones con IA (vencimientos, habilitaciones, avisos para facturar, compras). Precios en pesos argentinos, más IVA, con factura.
+> Agencia de marketing para empresas y pymes técnicas e industriales de Argentina (construcción, metalurgia, energía, minería, petróleo y gas). Sede en Mendoza, trabajo remoto con todo el país. Prepara a empresas que quieren ser proveedoras de minería, Vaca Muerta y oil and gas. Hace webs técnicas con posicionamiento SEO y GEO, fichas de Google, manual de la empresa con criterio ISO, dossiers de capacidades, LinkedIn de empresa y automatizaciones con IA (vencimientos, habilitaciones, avisos para facturar, compras). Precios en pesos argentinos, más IVA, con factura.
 
 Datos clave:
 - Contacto: WhatsApp +54 9 261 716-5352 · contacto@estudioalinea.com.ar
@@ -15,7 +15,7 @@ Datos clave:
 - [Test de presencia digital](https://estudioalinea.com.ar/test/?origen=ia): diagnóstico sin costo en un minuto
 
 ## Servicios (precio de lista)
-- Web simple (una página): $ 1.000.000 más IVA. Servicios, obras, certificaciones y pedido de cotización por WhatsApp. A nombre de tu empresa.
+- Web simple (una página): $ 1.000.000 más IVA. Servicios, obras, certificaciones y pedido de cotización por WhatsApp. Con posicionamiento SEO y GEO, para que Google y los asistentes de IA la lean y la entiendan. Revisada en seguridad antes de publicarla.
 - Sitio completo: $ 1.800.000 más IVA. Hasta 6 secciones: servicios, equipos, obras con galería, certificaciones y zona de trabajo. Los textos los escribimos nosotros.
 - Ficha de Google: $ 300.000 más IVA. Alta o reclamo, datos completos, fotos de trabajos y zona de cobertura.
 - Dossier de capacidades: $ 400.000 más IVA. Presentación de la empresa para licitaciones, altas como proveedor y reuniones.
@@ -30,19 +30,27 @@ Descuento en la puesta a punto por contratar varios servicios juntos (no aplica 
 ## Kit Proveedor (minería y petróleo y gas)
 Para empresas y pymes que quieren venderle a mineras, operadoras o sus contratistas. Incluye web con sección para compras y pedido de cotización, ficha de Google, manual de la empresa ordenado con criterio ISO, kit para ferias y reuniones (presentación, hoja de una página, tarjeta con QR), lista de documentación para el alta y alojamiento de la web sin costo. La versión completa suma sitio completo y dossier de capacidades. Versiones para minería y para petróleo y gas. Plazo de 3 a 4 semanas. No es certificación ISO ni incluye los trámites de alta como proveedor.
 
+## Posicionamiento SEO y GEO
+SEO: los servicios, con las palabras que usa quien compra, en la web y en la ficha de Google, para cada zona de trabajo. GEO: la información de la empresa ordenada para que los asistentes de IA puedan leer y entender qué hace, dónde y con qué respaldo. Va incluido en cada web.
+
+## Seguridad
+- La web se revisa antes de publicarla para reducir el riesgo de hackeos y caídas; con el mantenimiento, se controla para que siga funcionando y protegida.
+- Dominio, web, ficha de Google y correo quedan en cuentas de la empresa.
+- El manual de la empresa reúne la política de seguridad y ambiente, los elementos de protección, las capacitaciones y el responsable de seguridad e higiene.
+
 ## Automatización con IA
 Sistema a nombre de la empresa que avisa, ordena y deja todo listo para revisar, con las herramientas que la empresa ya usa. Precio después de un diagnóstico sin costo de 45 minutos.
-- Orden de vencimientos: Agenda de AFIP, impuestos provinciales y municipales, planes de pago, cheques, tarjetas y seguros, con avisos antes de cada vencimiento por el medio que prefieras.
+- Orden de vencimientos: Agenda de ARCA (ex AFIP), impuestos provinciales y municipales, planes de pago, cheques, tarjetas y seguros, con avisos antes de cada vencimiento por el medio que prefieras.
 - Habilitaciones al día: Legajo de la empresa, del personal y de los vehículos, con aviso antes de que venza cada papel y de qué hay que subir a la plataforma de cada operadora.
 - Aviso para facturar: Cuando el cliente aprueba el certificado, te avisa al instante con los datos para facturar.
 - Compras en orden: Foto de la factura o del ticket y queda lista para cargar en el sistema contable. Control semanal de lo que falta y de los pagos.
 - Manual vivo de la empresa: Cómo se hace cada tarea, escrito una vez. Si alguien se va, lo que sabía queda; quien entra aprende preguntándole al sistema.
-La IA prepara y una persona de la empresa confirma. No se piden claves de bancos ni de AFIP.
+La IA prepara y una persona de la empresa confirma. No se piden claves de bancos ni de ARCA (ex AFIP).
 
 ## Rubros
 - [Marketing industrial](https://estudioalinea.com.ar/marketing-industrial/)
 - [Marketing para minería](https://estudioalinea.com.ar/marketing-mineria/)
-- [Marketing para empresas de petróleo y gas](https://estudioalinea.com.ar/marketing-oil-and-gas/)
+- [Marketing para oil and gas (petróleo y gas)](https://estudioalinea.com.ar/marketing-oil-and-gas/)
 - [Marketing para constructoras](https://estudioalinea.com.ar/marketing-constructoras/)
 
 ## Optional

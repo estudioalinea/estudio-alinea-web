@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Carrusel Navidad 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=EB+Garamond:ital,wght@0,500;1,500&family=Comfortaa:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --pizarra:#2C3649; --medianoche:#0F1E33; --cobalto:#2E4A67;
+  --bronce:#B8945B; --bronce-texto:#7E6235; --pergamino:#D8CEBE;
+  --porcelana:#F4F0E8; --tinta:#0F1E33; --tinta-suave:#46526A; --linea:#DDD5C7;
+}
+*{box-sizing:border-box;margin:0}
+body{background:#888;font-family:"Montserrat",sans-serif;display:flex;flex-direction:column;gap:40px;padding:40px;align-items:center}
+.slide{width:1080px;height:1350px;position:relative;overflow:hidden;padding:110px 100px;display:flex;flex-direction:column}
+.osc{background:var(--pizarra);color:var(--porcelana)}
+.cla{background:var(--porcelana);color:var(--tinta)}
+.top{display:flex;justify-content:space-between;align-items:center;font-size:22px;letter-spacing:.22em;text-transform:uppercase;font-weight:600}
+.osc .top{color:var(--bronce)} .cla .top{color:var(--bronce-texto)}
+.num{font-weight:500;letter-spacing:.1em}
+h1,h2{font-family:"EB Garamond",serif;font-weight:500;letter-spacing:-.01em}
+h1{font-size:118px;line-height:1.02}
+h2{font-size:96px;line-height:1.04}
+h1 em,h2 em{font-style:italic;color:var(--bronce)}
+.cla h2 em{color:var(--cobalto)}
+p.cuerpo{font-size:36px;line-height:1.5;max-width:28ch;margin-top:44px}
+.osc p.cuerpo{color:var(--pergamino)} .cla p.cuerpo{color:var(--tinta-suave)}
+.abajo{margin-top:auto}
+.logo{display:inline-flex;align-items:baseline;gap:.28em;font-size:46px;letter-spacing:-.02em;color:var(--pergamino)}
+.logo .l1{font-weight:300}.logo .l2{font-weight:700}
+.logo .a{font-family:"Comfortaa",sans-serif;font-weight:700;color:var(--bronce)}
+.pie{display:flex;justify-content:space-between;align-items:flex-end}
+.desliza{font-size:24px;letter-spacing:.2em;text-transform:uppercase;font-weight:600;color:var(--bronce)}
+.regla{width:120px;height:3px;background:var(--bronce);margin:0 0 56px}
+.marca-chica{font-size:22px;color:var(--tinta-suave);letter-spacing:.04em}
+.marca-chica b{color:var(--bronce-texto)}
+svg.adornos{position:absolute;right:70px;top:0}
+.web{font-size:26px;color:var(--pergamino);letter-spacing:.04em;margin-top:18px}
+</style>
+</head>
+<body>
+
+<!-- 1 · Portada: los tres círculos colgados como adornos, desalineados -->
+<section class="slide osc" id="s1">
+  <svg class="adornos" width="420" height="760" viewBox="0 0 420 760" aria-hidden="true">
+    <line x1="80" y1="0" x2="80" y2="300" stroke="#B8945B" stroke-width="2"/>
+    <circle cx="80" cy="360" r="60" fill="#2E4A67" stroke="#B8945B" stroke-width="3"/>
+    <line x1="220" y1="0" x2="220" y2="470" stroke="#B8945B" stroke-width="2"/>
+    <circle cx="220" cy="530" r="60" fill="#D8CEBE"/>
+    <line x1="350" y1="0" x2="350" y2="180" stroke="#B8945B" stroke-width="2"/>
+    <circle cx="350" cy="240" r="60" fill="#B8945B"/>
+  </svg>
+  <div class="top"><span>Navidad 2026</span></div>
+  <div class="abajo">
+    <h1>Lo que le<br>deseamos a tu<br>empresa para<br><em>2027</em></h1>
+    <div class="pie" style="margin-top:80px">
+      <span class="logo"><span class="l1">estudio</span><span class="a">a</span><span class="l2">linea</span></span>
+      <span class="desliza">Deslizá →</span>
+    </div>
+  </div>
+</section>
+
+<!-- 2 -->
+<section class="slide cla" id="s2">
+  <div class="top"><span>Deseo 1</span><span class="num">02 / 06</span></div>
+  <div class="abajo">
+    <div class="regla"></div>
+    <h2>Que el trabajo<br>bien hecho<br><em>se vea.</em></h2>
+    <p class="cuerpo">Las obras, los equipos y las certificaciones de tu empresa, a la vista de quien te busca.</p>
+    <p class="marca-chica" style="margin-top:90px">estudio <b>a</b>linea</p>
+  </div>
+</section>
+
+<!-- 3 -->
+<section class="slide cla" id="s3">
+  <div class="top"><span>Deseo 2</span><span class="num">03 / 06</span></div>
+  <div class="abajo">
+    <div class="regla"></div>
+    <h2>Que ninguna<br>consulta quede<br><em>sin respuesta.</em></h2>
+    <p class="cuerpo">Cada pedido de cotización que llega es una obra que puede empezar.</p>
+    <p class="marca-chica" style="margin-top:90px">estudio <b>a</b>linea</p>
+  </div>
+</section>
+
+<!-- 4 -->
+<section class="slide cla" id="s4">
+  <div class="top"><span>Deseo 3</span><span class="num">04 / 06</span></div>
+  <div class="abajo">
+    <div class="regla"></div>
+    <h2>Que el papeleo<br>no frene<br><em>la obra.</em></h2>
+    <p class="cuerpo">Seguros, ART y habilitaciones al día, sin correr al último momento.</p>
+    <p class="marca-chica" style="margin-top:90px">estudio <b>a</b>linea</p>
+  </div>
+</section>
+
+<!-- 5 -->
+<section class="slide cla" id="s5">
+  <div class="top"><span>Deseo 4</span><span class="num">05 / 06</span></div>
+  <div class="abajo">
+    <div class="regla"></div>
+    <h2>Que 2027 te<br>encuentre listo<br><em>cuando te llamen.</em></h2>
+    <p class="cuerpo">Para la minería, para Vaca Muerta o para la próxima licitación.</p>
+    <p class="marca-chica" style="margin-top:90px">estudio <b>a</b>linea</p>
+  </div>
+</section>
+
+<!-- 6 · Cierre: los tres círculos alineados sobre el eje de bronce -->
+<section class="slide osc" id="s6">
+  <div class="top"><span>Felices fiestas</span><span class="num">06 / 06</span></div>
+  <svg width="880" height="300" viewBox="0 0 880 300" style="margin-top:120px" aria-hidden="true">
+    <line x1="0" y1="150" x2="880" y2="150" stroke="#B8945B" stroke-width="3"/>
+    <circle cx="250" cy="150" r="80" fill="#2E4A67" stroke="#B8945B" stroke-width="3"/>
+    <circle cx="440" cy="150" r="80" fill="#D8CEBE"/>
+    <circle cx="630" cy="150" r="80" fill="#B8945B"/>
+  </svg>
+  <div class="abajo">
+    <h2>Que todo<br>quede <em>alineado.</em></h2>
+    <p class="cuerpo">Gracias a cada empresa que nos abrió la puerta en estos primeros meses. Nos vemos en 2027.</p>
+    <div style="margin-top:70px">
+      <span class="logo"><span class="l1">estudio</span><span class="a">a</span><span class="l2">linea</span></span>
+      <p class="web">estudioalinea.com.ar</p>
+    </div>
+  </div>
+</section>
+
+</body>
+</html>
